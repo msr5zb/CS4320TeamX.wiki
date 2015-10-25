@@ -3,7 +3,7 @@
 <ul>
 	<li><b>Michael Rallo</b>: Junior, CS Major. Dapples in a bit of everything. Is our platform guy. Responsible for providing a platform for which the team to work. May help with various parts of the project where needed.</li>
 
-	<li><b>Michael Koboldt</b>: Senior; Basic web language experience (html, css, javascript, scss), CMS experience (wordpress, drupal, etc.), experience with PHP, SQL, PostgreSQL, C, C++. I will be 		  floating between front and backend, but I am hopeful to work mostly in the front- 		  		  end/presentation of our project.</li>
+	<li><b>Michael Koboldt</b>: Senior; Basic web language experience (html, css, javascript, scss), CMS experience (wordpress, drupal, etc.), experience with PHP, SQL, PostgreSQL, C, C++. I will be 		  floating between front and backend, but I am hopeful to work mostly in the front-end/presentation of our project.</li>
 
 	<li><b>William Minard</b>: Senior CS major. Strongest with PHP and database creation and management.Also fairly familiar with web-based languages such as HTML, CSS, JavaScript, etc. Will be the 	 	  middleman connecting front end to back end. Willing to help with front end as well.</li>
 
