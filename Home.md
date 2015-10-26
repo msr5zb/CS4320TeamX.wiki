@@ -11,7 +11,7 @@
 
 	<li><b>Karolina Hryszko</b>: Senior CS major. Database creation and management experience. Can help with any part necessary. Knowledge in object oriented languages. Responsible for database part of 		 project.</li>
 
-	<li><b>Dustin Rios</b>: Senior CS major. Database experience. Will assist where I am needed. Database Admin for project.</li>
+	<li><b>Dustin Rios</b>: Senior CS major. Database experience. Database Admin for project. Will be responsible for designing the SQL database and maintaining the system. This will include creating functioning indices to allow the system to increase query efficiency.</li>
 </ul>
 <h2>Chosen Software Stack:</h2> 
 
