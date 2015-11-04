@@ -3,7 +3,7 @@
 
 <h1>Sprint Milestones:</h1>
 <p>10/29/2015 - 3:00pm - Full Team Attendance</p>
-
+<p>Michael Rallo, Michael Koboldt, William Minard, Jaynanth Kanugo, Karolina Kryszko, Dustin Rios</p>
 
 
 <h2>General:</h2> 
@@ -11,9 +11,9 @@
 <p>Mike-R/Will will keep sprint organization steady and stable. They will provide version updates/documentation on updates software/code.</p>
 <ul>
     <li>Provide Updated Documentation of the Project.</li>
-    <p>[Lead: Backups: |Accomplished?(no)]</p>
+    <p>[Lead:Rallo Backups:William |Accomplished?(no)]</p>
     <li>Ensure Pages/Files are Structured in a readable Manner.</li>
-    <p>[Lead: Backups: |Accomplished?(no)]</p>
+    <p>[Lead:William Backups:Michael-R |Accomplished?(no)]</p>
 </ul>
 
 
@@ -22,9 +22,9 @@
 <p>Dustin/Kara/Will will develop/work on a database. Jay/Mike-K will provide insight on how to interact with the Database via a Laravel application.</p>
 <ul>
     <li>Ensure we have a platform/application that can host/manage a PostGreSQL Database</li>
-    <p>[Lead: Backups: |Accomplished?(no)]</p>
-    <li>Create basic Database Tables That is outlines by our ERD</li>
-    <p>[Lead: Backups: |Accomplished?(no)]</p>
+    <p>[Lead:Rallo Backups:Jay |Accomplished?(no)]</p>
+    <li>Create basic Database Tables That is outlined by our ERD</li>
+    <p>[Lead:Dustin Backups:Kara |Accomplished?(no)]</p>
 </ul>
 
 
@@ -34,9 +34,9 @@
 <p>Kara/Mike-R will provide sketches on how the site skeleton shall look.</p>
 <ul>
     <li>Provide Documentation on how the site sekelton will look.</li>
-    <p>[Lead: Backups: |Accomplished?(no)]</p>
+    <p>[Lead:Kara Backups:Rallo |Accomplished?(no)]</p>
     <li>Convert/Create into a html doc to be deployed.</li>
-    <p>[Lead: Backups: |Accomplished?(no)]</p>
+    <p>[Lead:Kara Backups:Rallo |Accomplished?(no)]</p>
 </ul>
 
 
@@ -45,9 +45,12 @@
 <p>Jay/Mike-K/Will will cover the logic of the system. How data will be transferred/managed</p>
 <ul>
     <li>Create Default Laravel Application/Service and pushed to github.</li>
-    <p>[Lead: Backups: |Accomplished?(no)]</p>
+    <p>[Lead:Rallo Backups:Jay |Accomplished?(no)]</p>
     <li>Tweak/Outline the Laravel Application so it is clear how to manipulate/manage code/data.</li>
-    <p>[Lead: Backups: |Accomplished?(no)]</p>
+    <p>[Lead:Jay Backups:Koboldt,Rallo |Accomplished?(no)]</p>
+    <li>Discuss/Outline protocols and how arrays will be filled/populated</li>
+    <p>[Lead:Kobolt Backups:william |Accomplished?(no)]</p>
+
 </ul>
 
 <h2>Testing:</h2> 
@@ -55,9 +58,9 @@
 <p>Jay/Mike-K/Mike-R will be in charge of testing to make sure things are running as they should be.</p>
 <ul>
     <li>Build/Deploy Site to ensure a base exists.</li>
-    <p>[Lead: Backups: |Accomplished?(no)]</p>
+    <p>[Lead:Rallo Backups:Jay |Accomplished?(no)]</p>
     <li>Deploy Site after Skeleton has been pushed to ensure no bugs</li>
-    <p>[Lead: Backups: |Accomplished?(no)]</p>
+    <p>[Lead:Rallo Backups:William,Koboldt |Accomplished?(no)]</p>
 </ul>
 
 
@@ -66,6 +69,6 @@
 <p>Michael-R will provide documentation on how to Build/Deploy The Project.</p>
 <ul>
     <li>Create a detailed guide on how to access/build/deploy the application.</li>
-    <p>[Lead: Backups: |Accomplished?(no)]</p>
+    <p>[Lead:Rallo Backups:William |Accomplished?(no)]</p>
 </ul>
 
