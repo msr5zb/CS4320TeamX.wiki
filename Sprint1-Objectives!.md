@@ -22,9 +22,9 @@
 <p>Dustin/Kara/Will will develop/work on a database. Jay/Mike-K will provide insight on how to interact with the Database via a Laravel application.</p>
 <ul>
     <li>Ensure we have a platform/application that can host/manage a PostGreSQL Database</li>
-    <p>[Lead:Rallo Backups:Jay |Accomplished?(no)]</p>
+    <p>[Lead:Rallo Backups:Jay |Accomplished?(yes)]</p>
     <li>Create basic Database Tables That is outlined by our ERD</li>
-    <p>[Lead:Dustin Backups:Kara |Accomplished?(no)]</p>
+    <p>[Lead:Dustin Backups:Kara |Accomplished?(yes)]</p>
 </ul>
 
 
@@ -34,7 +34,7 @@
 <p>Kara/Mike-R will provide sketches on how the site skeleton shall look.</p>
 <ul>
     <li>Provide Documentation on how the site sekelton will look.</li>
-    <p>[Lead:Kara Backups:Rallo |Accomplished?(no)]</p>
+    <p>[Lead:Kara Backups:Rallo |Accomplished?(yes)]</p>
     <li>Convert/Create into a html doc to be deployed.</li>
     <p>[Lead:Kara Backups:Rallo |Accomplished?(no)]</p>
 </ul>
@@ -45,11 +45,11 @@
 <p>Jay/Mike-K/Will will cover the logic of the system. How data will be transferred/managed</p>
 <ul>
     <li>Create Default Laravel Application/Service and pushed to github.</li>
-    <p>[Lead:Rallo Backups:Jay |Accomplished?(no)]</p>
+    <p>[Lead:Rallo Backups:Jay |Accomplished?(yes)]</p>
     <li>Tweak/Outline the Laravel Application so it is clear how to manipulate/manage code/data.</li>
-    <p>[Lead:Jay Backups:Koboldt,Rallo |Accomplished?(no)]</p>
+    <p>[Lead:Jay Backups:Koboldt,Rallo |Accomplished?(yes)]</p>
     <li>Discuss/Outline protocols and how arrays will be filled/populated</li>
-    <p>[Lead:Kobolt Backups:william |Accomplished?(no)]</p>
+    <p>[Lead:Kobolt Backups:william |Accomplished?(yes)]</p>
 
 </ul>
 
@@ -58,7 +58,7 @@
 <p>Jay/Mike-K/Mike-R will be in charge of testing to make sure things are running as they should be.</p>
 <ul>
     <li>Build/Deploy Site to ensure a base exists.</li>
-    <p>[Lead:Rallo Backups:Jay |Accomplished?(no)]</p>
+    <p>[Lead:Rallo Backups:Jay |Accomplished?(yes)]</p>
     <li>Deploy Site after Skeleton has been pushed to ensure no bugs</li>
     <p>[Lead:Rallo Backups:William,Koboldt |Accomplished?(no)]</p>
 </ul>
