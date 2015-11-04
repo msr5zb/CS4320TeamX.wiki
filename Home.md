@@ -22,8 +22,7 @@
 	
 <h2>Chosen Platform as a Service (PaaS):</h2>
 
-	-Microsoft Azure WebApp Service (html, css, js, frameworks, etc)	
-	-Microsoft Azure Database Service (Sql, MySql, etc)
+	-OpenShift	
 
 <h2>Chosen Project Management site:</h2>
 	
