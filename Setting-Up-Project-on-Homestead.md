@@ -9,6 +9,6 @@
 6. launch the virtual machine by `homestead up`
 7. log into the vm by `homestead install`
 8. Navigate to the repo on the VM 
-9. install all the required packages by `composer install`
-10. Migrate all the databases by `php artisan migrate`
+9. install all the required packages by `composer install` on the homestead VM
+10. Migrate all the databases by `php artisan migrate` on the homestead VM
 11. Open the app URL on browser and you're are done!!
