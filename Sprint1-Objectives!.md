@@ -2,6 +2,7 @@
 
 
 <h1>Sprint Milestones:</h1>
+<p>10/29/2015 - 3:00pm - Full Team Attendance</p>
 <h2>General:</h2> 
 <p>Mike-R/Will will keep sprint organization steady and stable. They will provide version updates/documentation on updates software/code.</p>
 
