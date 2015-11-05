@@ -5,8 +5,8 @@
 <p>10/29/2015 - 3:00pm - Full Team Attendance</p>
 <p>Michael Rallo, Michael Koboldt, William Minard, Jaynanth Kanugo, Karolina Kryszko, Dustin Rios</p>
 <p>After Class / Student Center / Online </p>
-<p>Link to Site: http://php-accesszou.rhcloud.com/auth/login </p>
-<p>For Build/Deployment Info: https://github.com/msr5zb/CS4320TeamX/wiki/OpenShift-Deployment-Build-Details</p>
+<p>[Link To Site!](http://php-accesszou.rhcloud.com/auth/login)</p>
+<p>: [Build / Deployment Information !](https://github.com/msr5zb/CS4320TeamX/wiki/OpenShift-Deployment-Build-Details)</p>
 
 
 <h2>General:</h2> 
