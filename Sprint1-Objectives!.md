@@ -1,7 +1,7 @@
 ![sprint1](http://i.imgur.com/P0WTMgI.jpg)
 
 
-<h1>Sprint Milestones:</h1>
+<h1>Sprint1 Milestones:</h1>
 <p>10/29/2015 - 3:00pm - Full Team Attendance</p>
 <p>Michael Rallo, Michael Koboldt, William Minard, Jaynanth Kanugo, Karolina Kryszko, Dustin Rios</p>
 <p>After Class / Student Center / Online </p>
