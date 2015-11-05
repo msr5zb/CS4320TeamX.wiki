@@ -1,10 +1,10 @@
 <h1>Repository Deployment</h1>
 
-<p>OpenShift: https://www.openshift.com/</p>
+OpenShift: https://www.openshift.com/
 <p>We will now be deploying our GitHub Repository using OpnShift</p>
 
-<p>To Access Details of our OpenShift Account, Visit: 
-<p>https://openshift.redhat.com/app/login?then=%2Fapp%2Fconsole</p>
+<p>To Access Details of our OpenShift Account, Visit:</p>
+https://openshift.redhat.com/app/login?then=%2Fapp%2Fconsole
 
 <p>Username: cs4320teamx@yahoo.com</p>
 <p>Pass: PokemonRocks!</p>
