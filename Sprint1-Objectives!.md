@@ -11,9 +11,9 @@
 <p>Mike-R/Will will keep sprint organization steady and stable. They will provide version updates/documentation on updates software/code.</p>
 <ul>
     <li>Provide Updated Documentation of the Project.</li>
-    <p>[Lead:Rallo Backups:William |Accomplished?(no)]</p>
+    <p>[Lead:Rallo Backups:William |Accomplished?(yes)]</p>
     <li>Ensure Pages/Files are Structured in a readable Manner.</li>
-    <p>[Lead:William Backups:Michael-R |Accomplished?(no)]</p>
+    <p>[Lead:William Backups:Michael-R |Accomplished?(yes)]</p>
 </ul>
 
 
@@ -36,7 +36,9 @@
     <li>Provide Documentation on how the site sekelton will look.</li>
     <p>[Lead:Kara Backups:Rallo |Accomplished?(yes)]</p>
     <li>Convert/Create into a html doc to be deployed.</li>
-    <p>[Lead:Kara Backups:Rallo |Accomplished?(no)]</p>
+    <p>[Lead:Kara Backups:Rallo |Accomplished?(yes)]</p>
+    <li>Create Log-in System/Page</li>
+    <p>[Lead:Jay Backups:Koboldt |Accomplished?(yes)]</p>
 </ul>
 
 
@@ -60,7 +62,7 @@
     <li>Build/Deploy Site to ensure a base exists.</li>
     <p>[Lead:Rallo Backups:Jay |Accomplished?(yes)]</p>
     <li>Deploy Site after Skeleton has been pushed to ensure no bugs</li>
-    <p>[Lead:Rallo Backups:William,Koboldt |Accomplished?(no)]</p>
+    <p>[Lead:Rallo Backups:William,Koboldt |Accomplished?(yes)]</p>
 </ul>
 
 
@@ -69,6 +71,6 @@
 <p>Michael-R will provide documentation on how to Build/Deploy The Project.</p>
 <ul>
     <li>Create a detailed guide on how to access/build/deploy the application.</li>
-    <p>[Lead:Rallo Backups:William |Accomplished?(no)]</p>
+    <p>[Lead:Rallo Backups:William |Accomplished?(yes)]</p>
 </ul>
 
