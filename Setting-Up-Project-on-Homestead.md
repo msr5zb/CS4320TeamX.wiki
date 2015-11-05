@@ -13,4 +13,5 @@
 8. Navigate to the repo on the VM 
 10. install all the required packages by `composer install` on the homestead VM
 11. Migrate all the databases by `php artisan migrate` on the homestead VM
-12. Open the app URL on browser and you're are done!!
+12. Seed the User database with dummy data using `php artisan db:seed`
+13. Open the app URL on browser and you're are done!!
