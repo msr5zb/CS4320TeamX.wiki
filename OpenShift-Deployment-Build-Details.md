@@ -37,7 +37,7 @@ To update the site, you must sign into jenkins here: https://jenkins-accesszou.r
 Username: admin
 Pass: PokemoneRocks!
 
-![jenkins2](http://imgur.com/BkGn41p)
+![jenkins2](http://imgur.com/BkGn41p.jpg)
 
 Once logged in, click php-build
  
