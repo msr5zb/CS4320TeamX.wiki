@@ -3,7 +3,7 @@
 
 <h1>Sprint1 Milestones:</h1>
 <p>10/29/2015 - 3:00pm - Full Team Attendance</p>
-<p>Michael Rallo, Michael Koboldt, William Minard, Jaynanth Kanugo, Karolina Kryszko, Dustin Rios</p>
+<p>Michael Rallo, Michael Koboldt, William Minard, Jayanth Kanugo, Karolina Kryszko, Dustin Rios</p>
 <p>After Class / Student Center / Online </p>
 [Link To Site!](http://php-accesszou.rhcloud.com/auth/login) <p>Feel Free to use Dummy Credentials of: Username: msr5zb Password: password</p>
 [Build / Deployment Information !](https://github.com/msr5zb/CS4320TeamX/wiki/OpenShift-Deployment-Build-Details)
@@ -53,7 +53,7 @@
     <p>Log In Page/Skeleton Pics Done</p>
 
     <li>Create Log-in System/Page</li>
-    <p>[Lead:Jay Backups:Koboldt |Accomplished?(yes)]</p>
+    <p>[Lead:Jay Backups:Koboldt |Accomplished?(yes)] <a href='https://github.com/msr5zb/CS4320TeamX/commit/98c20772224c27d9a24350060021ca3e845017a5'>Commit Merged with master</a></p>
     <p>Log-in system implemented (see resouce > view folder) with dummy data and page</p>
 </ul>
 
@@ -98,4 +98,3 @@
     <p>[Lead:Rallo Backups:William |Accomplished?(yes)]</p>
     <p>Wiki Page was created called Openshift-Build Details</p>
 </ul>
-
