@@ -16,8 +16,11 @@
 <ul>
     <li>Provide Updated Documentation of the Project.</li>
     <p>[Lead:Rallo Backups:William |Accomplished?(yes)]</p>
+    <p>Uploaded local copies of Info Docs, as well as Wikis.</p>
+
     <li>Ensure Pages/Files are Structured in a readable Manner.</li>
     <p>[Lead:William Backups:Michael-R |Accomplished?(yes)]</p>
+    <p>Checked and verified Files were organized and eay to understand location-wise.</p>
 </ul>
 
 
@@ -27,8 +30,12 @@
 <ul>
     <li>Ensure we have a platform/application that can host/manage a PostGreSQL Database</li>
     <p>[Lead:Rallo Backups:Jay |Accomplished?(yes)]</p>
+    <p>Created Openshift account with Jenkins to deploy/build as desired. See Openshift Details Wiki.</p>
+
+
     <li>Create basic Database Tables That is outlined by our ERD</li>
     <p>[Lead:Dustin Backups:Kara |Accomplished?(yes)]</p>
+    <p>Created Tables located in the database/migrations folder</p>
 </ul>
 
 
@@ -39,10 +46,15 @@
 <ul>
     <li>Provide Documentation on how the site sekelton will look.</li>
     <p>[Lead:Kara Backups:Rallo |Accomplished?(yes)]</p>
+    <p>Yes, upload detailed pictures to Slack</p>
+
     <li>Convert/Create into a html doc to be deployed.</li>
     <p>[Lead:Kara Backups:Rallo |Accomplished?(yes)]</p>
+    <p>Log In Page/Skeleton Pics Done</p>
+
     <li>Create Log-in System/Page</li>
     <p>[Lead:Jay Backups:Koboldt |Accomplished?(yes)]</p>
+    <p>Log-in system implemented (see resouce > view folder) with dummy data and page</p>
 </ul>
 
 
@@ -52,10 +64,15 @@
 <ul>
     <li>Create Default Laravel Application/Service and pushed to github.</li>
     <p>[Lead:Rallo Backups:Jay |Accomplished?(yes)]</p>
+    <p>Laravel Default Template Successfully implemented/pushed.</p>
+
     <li>Tweak/Outline the Laravel Application so it is clear how to manipulate/manage code/data.</li>
     <p>[Lead:Jay Backups:Koboldt,Rallo |Accomplished?(yes)]</p>
+    <p>Explained how folder structure should be layed out and what files did what.</p>
+
     <li>Discuss/Outline protocols and how arrays will be filled/populated</li>
     <p>[Lead:Kobolt Backups:william |Accomplished?(yes)]</p>
+    <p>Discussed within meet-up</p>
 
 </ul>
 
@@ -65,8 +82,11 @@
 <ul>
     <li>Build/Deploy Site to ensure a base exists.</li>
     <p>[Lead:Rallo Backups:Jay |Accomplished?(yes)]</p>
+    <p>Built and Verified~</p>
+
     <li>Deploy Site after Skeleton has been pushed to ensure no bugs</li>
     <p>[Lead:Rallo Backups:William,Koboldt |Accomplished?(yes)]</p>
+    <p>Build Successful, Bugs Worked out</p>
 </ul>
 
 
