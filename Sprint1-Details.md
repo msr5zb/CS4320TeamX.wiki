@@ -96,5 +96,6 @@
 <ul>
     <li>Create a detailed guide on how to access/build/deploy the application.</li>
     <p>[Lead:Rallo Backups:William |Accomplished?(yes)]</p>
+    <p>Wiki Page was created called Openshift-Build Details</p>
 </ul>
 
