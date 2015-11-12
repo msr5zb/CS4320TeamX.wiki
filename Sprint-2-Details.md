@@ -57,9 +57,10 @@
     <li>Create Forms / Php Core Established!</li>
     <p>[Lead:Koboldt Backups:William |Accomplished?(yes)]</p>
     <a href="https://github.com/msr5zb/CS4320TeamX/blob/master/app/Http/Controllers/AccessTypeController.php">link to update</a>
+<br>
 <a href="https://github.com/msr5zb/CS4320TeamX/blob/master/resources/views/accessType/testScore.blade.php" >link to update</a>
     <p>Basic php core components have been worked out. Forms Created.</p>
-
+    <a href="https://github.com/msr5zb/CS4320TeamX/blob/master/resources/views/home.blade.php" >link to update</a>
 
 </ul>
 
