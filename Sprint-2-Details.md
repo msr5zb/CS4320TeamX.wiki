@@ -14,7 +14,7 @@
 <h4>Goals:</h4>
 <ul>
     <li>Ensure EVERYONE has local host laravel homstead installed and working with Database !</li>
-    <p>[Lead:Rallo Backups:William |Accomplished?(yes)]</p>
+    <p>[Lead:William Backups:Rallo |Accomplished?(yes)]</p>
     <p>Everyone has homestead installed and can now work/test locally!</p>
 
     <li>Make Sure Wiki Page For Sprint 2 is up and good to go</li>
@@ -50,6 +50,10 @@
 <h2>Logic:</h1> 
 <h4>Goals:</h4>
 <ul>
+    <li>Finalized Plans for MVC!</li>
+    <p>[Lead:WIlliam Backups:Kobodlt |Accomplished?(yes)]</p>
+    <p>Plans have been Finialized!</p>
+
     <li>Create Forms / Php Core Established!</li>
     <p>[Lead:Koboldt Backups:William |Accomplished?(yes)]</p>
     <p>Basic php core components have been worked out. Forms Created.</p>
@@ -64,10 +68,6 @@
     <p>[Lead:Rallo Backups:Jay |Accomplished?(yes)]</p>
     <p>Built and Verified~</p>
 
-    <li>Deploy Site after Skeleton has been pushed to ensure no bugs</li>
-    <p>[Lead:Rallo Backups:William,Koboldt |Accomplished?(yes)]</p>
-    <p>Build Successful, Bugs Worked out</p>
 </ul>
-
 
 
