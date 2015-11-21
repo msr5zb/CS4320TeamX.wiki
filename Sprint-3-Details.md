@@ -4,7 +4,7 @@
 <h1>Sprint 3 Milestones:</h1>
 <p>11/12/2015 - 3:00pm - Full Team Attendance</p>
 <p>Michael Rallo, Michael Koboldt, William Minard, Jayanth Kanugo, Karolina Kryszko, Dustin Rios</p>
-<p>At Will Minard's Place </p>
+<p>At Dustin Rio's Place </p>
 [Link To Site!](http://php-accesszou.rhcloud.com/auth/login) <p>Feel Free to use Dummy Credentials of: Username: msr5zb Password: password</p>
 [Build / Deployment Information !](https://github.com/msr5zb/CS4320TeamX/wiki/OpenShift-Deployment-Build-Details)
 
@@ -29,6 +29,10 @@
     <li>Ensure Database Has no problems, Resolved DB-Related Issues</li>
     <p>[Lead:Dustin Rios Backups:Kara |Accomplished?(yes)]</p>
     <p>Database working smoothly !</p>
+
+    <li>Add Admin Status to User Table!</li>
+    <p>[Lead:Dustin Rios Backups:Jay |Accomplished?(yes)]</p>
+    <p>Element Added Successfully!</p>
 </ul>
 
 
