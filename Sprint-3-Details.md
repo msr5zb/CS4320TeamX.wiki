@@ -1,1 +1,1 @@
-<h2>Details of Sprint 3</h2>
+<h2>Sprint 3 Milestone:</h2>
