@@ -35,7 +35,7 @@ On how FTP'ing into it as well (simplifies viewing/file manipulation if needed) 
 To update the site, you must sign into jenkins here: https://jenkins-accesszou.rhcloud.com/login?from=%2F
 
 Username: admin
-Pass: PokemoneRocks!
+Pass: PokemonRocks!
 
 ![jenkins2](http://imgur.com/BkGn41p.jpg)
 
